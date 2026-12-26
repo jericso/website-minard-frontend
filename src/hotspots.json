@@ -1,0 +1,346 @@
+[
+  {
+    "id": "kovno",
+    "name": "Kovno",
+    "lon": 24,
+    "lat": 54.9,
+    "army": "Advance: 422,000 men cross the Niemen. Retreat: 4,000 recross.",
+    "scenes": [
+      {
+        "book": 9,
+        "chapters": [
+          2,
+          4
+        ],
+        "title": "The crossing of the Niemen",
+        "gist": "The French cross the frontier on 12 June 1812. Alexander, in Vilna, writes to Napoleon asking whether this is an invasion.",
+        "q": "Napoleon crosses the Niemen and enters Russia"
+      }
+    ]
+  },
+  {
+    "id": "vilna",
+    "name": "Vilna",
+    "lon": 25.3,
+    "lat": 54.7,
+    "army": "Advance: 340,000 men. Retreat: 8,000 men.",
+    "scenes": [
+      {
+        "book": 9,
+        "chapters": [
+          3,
+          7
+        ],
+        "title": "The tsar's ball and the mission of Balashev",
+        "gist": "Defence plans are muddled while Alexander attends a ball. He sends General Balashev with a note; Balashev meets Murat, then Napoleon.",
+        "q": "Balashev delivers the tsar's letter to Napoleon at Vilna"
+      },
+      {
+        "book": 15,
+        "chapters": [
+          10,
+          11
+        ],
+        "title": "Kutuzov at Vilna after the retreat",
+        "gist": "Kutuzov goes to Vilna, is honoured by the tsar, and is then replaced as commander.",
+        "q": "Kutuzov at Vilna honoured by the tsar and replaced"
+      }
+    ]
+  },
+  {
+    "id": "vitebsk",
+    "name": "Vitebsk",
+    "lon": 30.2,
+    "lat": 55.2,
+    "army": "Advance: 210,000 men.",
+    "note": "The marker is approximate. These chapters cover the first clashes of the campaign in July.",
+    "scenes": [
+      {
+        "book": 9,
+        "chapters": [
+          12,
+          15
+        ],
+        "title": "Rostov's first charge",
+        "gist": "Nicholas Rostov and Ilyin spend a night in a tavern. At dawn Rostov charges the French dragoons and takes a prisoner.",
+        "q": "Rostov charges the French dragoons and takes a prisoner"
+      }
+    ]
+  },
+  {
+    "id": "smolensk",
+    "name": "Smolensk",
+    "lon": 32,
+    "lat": 54.8,
+    "army": "Advance: 145,000 men. Retreat: 24,000 men.",
+    "scenes": [
+      {
+        "book": 10,
+        "chapters": [
+          4,
+          5
+        ],
+        "title": "Smolensk burns",
+        "gist": "The French take Smolensk and the city burns, and Prince Andrei retreats with the army.",
+        "q": "Smolensk burns and Prince Andrei retreats"
+      },
+      {
+        "book": 10,
+        "chapters": [
+          8,
+          12
+        ],
+        "title": "Bald Hills: the old prince dies",
+        "gist": "The old prince dies as the French approach. Princess Mary is cut off at Bogucharovo, where the peasants refuse to help her leave.",
+        "q": "Princess Mary at Bogucharovo after her father's death, the peasants refuse to let her leave"
+      },
+      {
+        "book": 10,
+        "chapters": [
+          13,
+          14
+        ],
+        "title": "Rostov at Bogucharovo",
+        "gist": "Rostov and Ilyin ride out for fodder and come to Bogucharovo, where Rostov meets Princess Mary.",
+        "q": "Rostov arrives at Bogucharovo and meets Princess Mary"
+      }
+    ]
+  },
+  {
+    "id": "borodino",
+    "name": "Borodino",
+    "lon": 35.8,
+    "lat": 55.55,
+    "army": "Not on Minard's chart. Nearby at Mozhaysk the army is 100,000 men advancing.",
+    "scenes": [
+      {
+        "book": 10,
+        "chapters": [
+          19,
+          23
+        ],
+        "title": "Pierre reaches the army",
+        "gist": "Pierre leaves Mozhaysk and reaches the army the day before the battle, while a church procession carries an icon through the lines.",
+        "q": "Pierre arrives at Borodino and the icon procession"
+      },
+      {
+        "book": 10,
+        "chapters": [
+          24,
+          30
+        ],
+        "title": "The eve of the battle",
+        "gist": "Prince Andrei and Pierre talk on the night of 25 August. In the French camp Napoleon inspects the ground and is brought his son's portrait.",
+        "q": "The night before Borodino, Andrei talks with Pierre, Napoleon receives his son's portrait"
+      },
+      {
+        "book": 10,
+        "chapters": [
+          31,
+          39
+        ],
+        "title": "The battle",
+        "gist": "Pierre finds himself at the battery. Kutuzov holds his ground, Prince Andrei is wounded, and Napoleon walks the field after.",
+        "q": "The battle of Borodino Pierre at the battery Andrei wounded"
+      }
+    ]
+  },
+  {
+    "id": "moscow",
+    "name": "Moscow",
+    "lon": 37.6,
+    "lat": 55.8,
+    "army": "The army holds at 100,000 men on arrival and when it leaves.",
+    "scenes": [
+      {
+        "book": 11,
+        "chapters": [
+          3,
+          4
+        ],
+        "title": "The council at Fili",
+        "gist": "Kutuzov's generals gather in a peasant hut to decide whether to fight for Moscow. He decides to give the city up rather than lose the army.",
+        "q": "Council of war at Fili Kutuzov decides to abandon Moscow"
+      },
+      {
+        "book": 11,
+        "chapters": [
+          12,
+          19
+        ],
+        "title": "The city is given up",
+        "gist": "The Rostovs pack to leave on the last day before the French arrive, and Natasha has the carts unloaded so wounded soldiers can ride. Kutuzov's order sends the army through Moscow.",
+        "q": "The Rostovs leave Moscow and Natasha loads the wounded"
+      },
+      {
+        "book": 11,
+        "chapters": [
+          18,
+          18
+        ],
+        "title": "Pierre in Bazdeev's empty house",
+        "gist": "After his interview with Rostopchin, Pierre leaves home and takes refuge in the empty house of his late benefactor, Bazdeev.",
+        "q": "Pierre living in Bazdeev's empty house after seeing Rostopchin"
+      },
+      {
+        "book": 11,
+        "chapters": [
+          19,
+          19
+        ],
+        "title": "Napoleon on Poklonnaya Hill",
+        "gist": "Napoleon reaches the hill above Moscow and waits for the city to send him its keys.",
+        "q": "Napoleon on Poklonnaya Hill looking at Moscow, waiting for the deputation"
+      },
+      {
+        "book": 11,
+        "chapters": [
+          24,
+          25
+        ],
+        "title": "Rostopchin's last day",
+        "gist": "Rostopchin misleads the crowds, releases prisoners, and a mob kills the man he has blamed as a traitor.",
+        "q": "Rostopchin and the mob, Vereshchagin killed"
+      },
+      {
+        "book": 11,
+        "chapters": [
+          26,
+          34
+        ],
+        "title": "The French enter; the fire",
+        "gist": "Murat's troops enter Moscow on 2 September. Fires break out, Pierre carries a girl out of a burning house, and he is arrested.",
+        "q": "The French enter Moscow, the fire, Pierre saves a child and is arrested"
+      },
+      {
+        "book": 12,
+        "chapters": [
+          9,
+          13
+        ],
+        "title": "Pierre before Davout",
+        "gist": "Pierre is held, then brought before Davout and led out to be shot. He is spared when the other prisoners are executed, and is then put in a shed with Platon Karataev.",
+        "q": "Pierre is spared at the execution and meets Platon Karataev"
+      }
+    ]
+  },
+  {
+    "id": "tarutino",
+    "name": "Tarutino",
+    "lon": 36.5,
+    "lat": 55.15,
+    "army": "Not on Minard's chart. This is the Russian army's camp south of Moscow.",
+    "note": "The marker is approximate. Tarutino is not on Minard's chart and sits south-west of Moscow.",
+    "scenes": [
+      {
+        "book": 13,
+        "chapters": [
+          2,
+          4
+        ],
+        "title": "The flank march",
+        "gist": "After Moscow is given up, the Russian army swings south and west across the French line of communication. Bennigsen's note and the Cossack's report that the French flank is unguarded set up the attack.",
+        "q": "The Russian army's flank march after the abandonment of Moscow, Bennigsen's note"
+      },
+      {
+        "book": 13,
+        "chapters": [
+          5,
+          7
+        ],
+        "title": "The night advance",
+        "gist": "Kutuzov orders an attack. The troops advance overnight, but Kutuzov accompanies the other column, which he expects will not attack in time.",
+        "q": "Kutuzov orders the attack, the troops advance by night"
+      },
+      {
+        "book": 13,
+        "chapters": [
+          15,
+          18
+        ],
+        "title": "Kutuzov at Tarutino",
+        "gist": "Napoleon sends an envoy with a peace letter. A messenger arrives at night with news that the French have left Moscow, and Kutuzov spends the rest of the campaign restraining his troops.",
+        "q": "Napoleon sends an envoy to Kutuzov at Tarutino, news that the French left Moscow"
+      }
+    ]
+  },
+  {
+    "id": "vyazma",
+    "name": "Vyazma road",
+    "lon": 34.3,
+    "lat": 55.2,
+    "army": "Retreat: 55,000 men at Vyazma, down to 37,000 at Dorogobuzh.",
+    "note": "The marker is approximate. These chapters follow the retreating army along this road.",
+    "scenes": [
+      {
+        "book": 13,
+        "chapters": [
+          11,
+          14
+        ],
+        "title": "Pierre marches with the French",
+        "gist": "After four weeks in captivity with Karataev, Pierre and the other prisoners are marched out of Moscow with the retreating army.",
+        "q": "Pierre and Karataev prisoners march with the retreating French"
+      },
+      {
+        "book": 14,
+        "chapters": [
+          4,
+          11
+        ],
+        "title": "The partisans",
+        "gist": "Denisov and Dolokhov harass the retreating column. Petya Rostov rides into a French camp with Dolokhov and is killed in the dawn attack.",
+        "q": "Denisov and Dolokhov partisans, Petya killed"
+      },
+      {
+        "book": 14,
+        "chapters": [
+          12,
+          15
+        ],
+        "title": "Karataev, and Pierre freed",
+        "gist": "On the march Karataev falls behind and is shot. Russian partisans then attack the column and Pierre is freed.",
+        "q": "Karataev is shot and Pierre is freed by the partisans"
+      }
+    ]
+  },
+  {
+    "id": "krasnoe",
+    "name": "Krasnoe",
+    "lon": 31.4,
+    "lat": 54.6,
+    "army": "Not labelled on Minard's chart. The retreat band here is already a fraction of the advance.",
+    "note": "The marker is approximate, placed on the retreat route between Smolensk and Orsha.",
+    "scenes": [
+      {
+        "book": 15,
+        "chapters": [
+          4,
+          7
+        ],
+        "title": "Kutuzov and the battles of Krasnoe",
+        "gist": "After Vyazma, Kutuzov holds his troops back from a costly pursuit. The battles of Krasnoe are fought from 5 to 8 November.",
+        "q": "Kutuzov pursues the retreating French and the battles of Krasnoe"
+      }
+    ]
+  },
+  {
+    "id": "berezina",
+    "name": "Berezina",
+    "lon": 28.5,
+    "lat": 54.2,
+    "army": "Retreat: 28,000 men at Borisov, 12,000 by Molodechno.",
+    "scenes": [
+      {
+        "book": 15,
+        "chapters": [
+          10,
+          10
+        ],
+        "title": "The crossing of the Berezina",
+        "gist": "Tolstoy writes about the French army's collapse, including the crossing of the Berezina.",
+        "q": "The French army melts away and the crossing of the Berezina"
+      }
+    ]
+  }
+]

@@ -1,0 +1,74 @@
+/* Colors come from --mm-* tokens. Override them from your site's theme, e.g. .mm { --mm-accent: var(--brand); } */
+.mm {
+  --mm-surface: #ffffff; --mm-fg: #1b2530; --mm-muted: #5a6877; --mm-line: #cfd6de;
+  --mm-advance: #c99a45; --mm-retreat: #3d4f63; --mm-accent: #a8342b;
+  --mm-btn: #212529; --mm-btn-fg: #ffffff; --mm-btn-hover: #424649; --mm-btn-ring: rgba(33, 37, 41, 0.5);
+  --mm-btn-font: 'Courier New', Courier, monospace;
+  font-family: 'Times New Roman', Times, serif;
+  color: var(--mm-fg);
+  font-size: 15px;
+  line-height: 1.55;
+  text-align: left;
+}
+.mm *, .mm *::before, .mm *::after { box-sizing: border-box; }
+
+.mm-legend { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; color: var(--mm-muted); margin: 24px 0 10px; }
+.mm-legend span { display: inline-flex; align-items: center; gap: 8px; }
+.mm-legend b { font-weight: 500; }
+.mm-sw { display: inline-block; width: 26px; height: 10px; border-radius: 1px; }
+.mm-sw.mm-adv { background: var(--mm-advance); }
+.mm-sw.mm-ret { background: var(--mm-retreat); }
+
+.mm-mapbox { overflow-x: auto; border: 1px solid var(--mm-line); background: var(--mm-surface); border-radius: 6px; }
+.mm-mapbox svg { display: block; min-width: 720px; width: 100%; height: auto; }
+.mm-adv-band line { stroke: var(--mm-advance); stroke-linecap: butt; }
+.mm-ret-band line { stroke: var(--mm-retreat); stroke-linecap: butt; }
+.mm-river { fill: none; stroke: var(--mm-line); stroke-width: 1.2; }
+.mm-bandlabel { font-size: 9px; fill: var(--mm-muted); }
+.mm-cityname { font-size: 11px; fill: var(--mm-fg); paint-order: stroke; stroke: var(--mm-surface); stroke-width: 3px; }
+
+.mm-hot { cursor: pointer; }
+.mm-hot .mm-ring { fill: var(--mm-surface); stroke: var(--mm-accent); stroke-width: 2; }
+.mm-hot .mm-halo { fill: var(--mm-accent); opacity: 0; }
+.mm-hot:hover .mm-halo, .mm-hot:focus .mm-halo, .mm-hot.mm-sel .mm-halo { opacity: 0.22; }
+.mm-hot.mm-sel .mm-ring { fill: var(--mm-accent); }
+.mm-hot:focus { outline: none; }
+.mm-hot:focus-visible .mm-ring { stroke-width: 3.5; }
+@media (prefers-reduced-motion: no-preference) { .mm-hot circle { transition: opacity 0.15s, fill 0.15s; } }
+
+.mm-stops { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 18px; padding: 0; list-style: none; }
+
+/* Buttons match prolegoma-frontend: Bootstrap's small "dark" and "outline-dark". */
+.mm-stops button, .mm-ask {
+  font: 400 14px/1.5 var(--mm-btn-font); color: var(--mm-btn); background: transparent;
+  border: 1px solid var(--mm-btn); border-radius: 4px; padding: 4px 8px; cursor: pointer;
+  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+.mm-stops button:hover, .mm-stops button[aria-pressed="true"], .mm-ask { background: var(--mm-btn); color: var(--mm-btn-fg); }
+.mm-ask:hover { background: var(--mm-btn-hover); border-color: var(--mm-btn-hover); }
+.mm-ask.mm-alt { background: transparent; color: var(--mm-btn); }
+.mm-ask.mm-alt:hover { background: var(--mm-btn); border-color: var(--mm-btn); color: var(--mm-btn-fg); }
+.mm-stops button:focus-visible, .mm-ask:focus-visible { outline: 0; box-shadow: 0 0 0 4px var(--mm-btn-ring); }
+.mm-ask:disabled { opacity: 0.65; cursor: progress; }
+
+.mm-panel { background: var(--mm-surface); border: 1px solid var(--mm-line); border-radius: 6px; padding: 20px; }
+.mm-panel h2 { font-size: 1.35rem; margin: 0 0 4px; }
+.mm-army { font-size: 12.5px; color: var(--mm-muted); margin: 0 0 16px; }
+.mm-note { margin-top: 14px; }
+.mm-scene { padding-top: 16px; margin-top: 16px; border-top: 1px solid var(--mm-line); }
+.mm-scene:first-of-type { border-top: 0; padding-top: 0; margin-top: 0; }
+.mm-where { font-size: 12px; color: var(--mm-accent); letter-spacing: 0.04em; text-transform: uppercase; }
+.mm-scene h3 { font-size: 1.02rem; margin: 2px 0 4px; }
+.mm-scene p { margin: 0 0 10px; max-width: max(68ch, 75%); }
+
+.mm-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.mm-out { margin-top: 12px; font-size: 13px; }
+.mm-out .mm-scope { color: var(--mm-muted); margin: 0 0 4px; }
+.mm-out blockquote { margin: 8px 0 0; padding: 0 0 0 12px; border-left: 3px solid var(--mm-advance); max-width: max(68ch, 75%); }
+.mm-src { display: block; font-size: 11.5px; color: var(--mm-muted); margin-top: 4px; }
+
+.mm-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; font-size: 13px; }
+.mm-links a { color: var(--mm-accent); }
+.mm-foot { margin: 28px auto 0; font-size: 12.5px; color: var(--mm-muted); max-width: max(78ch, 75%); text-align: center; }
+.mm-foot p { margin: 0 0 8px; }
