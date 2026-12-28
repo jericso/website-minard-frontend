@@ -5,7 +5,7 @@ export default defineConfig({
   plugins: [react()],
   server: {
     proxy: {
-      '/api': { target: 'https://dev.prolegoma.com', changeOrigin: true },
+      '/api': { target: 'https://minard.prolegoma.com', changeOrigin: true },
     },
   },
 });
